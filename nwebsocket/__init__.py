@@ -19,7 +19,7 @@ from wsproto.events import (
 
 from .events import ws_socket_manage
 
-__version__ = '1.0.0'
+__version__ = '1.0.1'
 
 
 class WebSocket(object):

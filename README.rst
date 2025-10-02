@@ -38,7 +38,7 @@ Install using pip
 Python version
 --------------
 
-Python 3.7+ is required.
+Python 3.7+ is required. Tested on Python 3.7 through 3.13.
 
 Usage
 =====
